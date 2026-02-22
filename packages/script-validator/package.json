@@ -1,0 +1,24 @@
+{
+  "name": "@fauxts/script-validator",
+  "version": "0.0.1",
+  "description": "TypeScript AST validation for generated workflow scripts",
+  "license": "MIT",
+  "author": "Fabian Kübler",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FabianKuebler/fauxts.git",
+    "directory": "packages/script-validator"
+  },
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "scripts": {},
+  "dependencies": {
+    "@fauxts/type-generator": "^0.0.1",
+    "ts-morph": "^24.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  }
+}

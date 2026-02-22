@@ -1,0 +1,40 @@
+{
+  "compilerOptions": {
+    "target": "ES2023",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "lib": ["ES2023"],
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "declaration": true,
+    "declarationMap": false,
+    "sourceMap": true,
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "composite": true,
+    "incremental": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUncheckedIndexedAccess": true,
+    "allowJs": false,
+    "baseUrl": ".",
+    "paths": {
+      "@fauxts/core": ["./packages/core/src/index.ts"],
+      "@fauxts/type-generator": ["./packages/type-generator/src/index.ts"],
+      "@fauxts/ai-prompt-engine": ["./packages/ai-prompt-engine/src/index.ts"],
+      "@fauxts/script-mapper": ["./packages/script-mapper/src/index.ts"],
+      "@fauxts/script-validator": ["./packages/script-validator/src/index.ts"],
+      "@fauxts/n8n-client": ["./packages/n8n-client/src/index.ts"],
+      "@fauxts/tracing": ["./packages/tracing/src/index.ts"],
+      "@fauxts/llm": ["./packages/llm/src/index.ts"],
+            "@fauxts/types": ["./shared/types/src/index.ts"],
+      "@fauxts/utils": ["./shared/utils/src/index.ts"]
+    }
+  },
+  "exclude": ["node_modules", "dist", "**/*.test.ts", "**/*.spec.ts"]
+}

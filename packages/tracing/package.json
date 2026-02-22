@@ -1,0 +1,23 @@
+{
+  "name": "@fauxts/tracing",
+  "version": "0.0.1",
+  "description": "File-based trace logging for workflow generation pipeline",
+  "license": "MIT",
+  "author": "Fabian Kübler",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FabianKuebler/fauxts.git",
+    "directory": "packages/tracing"
+  },
+  "private": true,
+  "type": "module",
+   "main": "./src/index.ts",
+  "scripts": {
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "tsx": "^4.7.1",
+    "typescript": "^5.4.2"
+  }
+}

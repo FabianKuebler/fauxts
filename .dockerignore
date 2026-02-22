@@ -1,0 +1,42 @@
+# Dependencies
+node_modules
+**/node_modules
+
+# Git
+.git
+.gitignore
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+
+# Build outputs
+dist
+build
+*.tsbuildinfo
+
+# Environment files (should be passed via docker -e)
+.env
+.env.*
+
+# Logs
+*.log
+npm-debug.log*
+
+# Test files
+coverage
+.nyc_output
+
+# Claude/AI
+.claude
+CLAUDE.md
+
+# Docs/images
+docs
+
+# Misc
+.DS_Store
+Thumbs.db
+.playwright-mcp

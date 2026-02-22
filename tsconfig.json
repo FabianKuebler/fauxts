@@ -1,0 +1,16 @@
+{
+  "extends": "./tsconfig.base.json",
+  "references": [
+    { "path": "./packages/core" },
+    { "path": "./packages/type-generator" },
+    { "path": "./packages/ai-prompt-engine" },
+    { "path": "./packages/script-mapper" },
+    { "path": "./packages/script-validator" },
+    { "path": "./packages/n8n-client" },
+    { "path": "./packages/tracing" },
+    { "path": "./packages/llm" },
+    { "path": "./apps/cli" },
+    { "path": "./apps/web" }
+  ],
+  "files": []
+}

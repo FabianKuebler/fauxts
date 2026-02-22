@@ -1,0 +1,24 @@
+{
+  "name": "@fauxts/web",
+  "version": "0.0.1",
+  "description": "Web interface for faux.ts workflow generation",
+  "license": "MIT",
+  "author": "Fabian Kübler",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FabianKuebler/fauxts.git",
+    "directory": "apps/web"
+  },
+  "main": "./src/server.ts",
+  "dependencies": {
+    "@fauxts/core": "^0.0.1",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "typescript": "^5.4.2"
+  }
+}

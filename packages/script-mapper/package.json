@@ -1,0 +1,25 @@
+{
+  "name": "@fauxts/script-mapper",
+  "version": "0.0.1",
+  "description": "Maps TypeScript DSL scripts to n8n workflows",
+  "license": "MIT",
+  "author": "Fabian Kübler",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FabianKuebler/fauxts.git",
+    "directory": "packages/script-mapper"
+  },
+  "main": "./src/index.ts",
+  "scripts": {
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@types/dagre": "^0.7.52",
+    "dagre": "^0.8.5",
+    "typescript": "^5.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "typescript": "^5.4.2"
+  }
+}

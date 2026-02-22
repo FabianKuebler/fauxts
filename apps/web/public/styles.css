@@ -1,0 +1,15 @@
+/* faux.ts web — overrides on top of daisyUI + Tailwind */
+
+/* n8n-demo web component */
+#wf-container n8n-demo {
+  display: block;
+  width: 100%;
+  min-height: 300px;
+  border: 1px solid oklch(var(--bc) / 0.15);
+  border-radius: var(--rounded-box, 1rem);
+}
+
+/* Collapse tweaks — tighter padding */
+.collapse-title.min-h-0 {
+  min-height: 0;
+}
